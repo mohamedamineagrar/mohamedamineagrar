@@ -34,13 +34,18 @@ Contributed to a platform for analyzing customer behavior in stores in real time
 #### 02 · [Tennis Match Prediction](https://github.com/mohamedamineagrar/tennis-match-prediction)
 **Data science & machine learning project**
 
-Predicting ATP match winners using historical data, player rankings, surface, and recent form. Compared logistic regression, XGBoost, and LightGBM with a temporal data split, and built a Streamlit interface for predictions and win probabilities.
+Explored ATP match prediction with logistic regression, XGBoost, and LightGBM. The notebook includes chronological experiments, and the Streamlit app uses the saved LightGBM model from a separate shuffled-split experiment.
 
 `Python` `Feature Engineering` `XGBoost` `LightGBM` `Streamlit`
 
-[Explore the repository →](https://github.com/mohamedamineagrar/tennis-match-prediction)
+#### 03 · [NutriTrack](https://github.com/mohamedamineagrar/Linka)
+**Hackathon project · Team of three**
 
-#### 03 · Face Anti-Spoofing with Swin Transformer
+Built a cold-chain monitoring prototype with a FastAPI backend and React dashboard for shipment status, anomalies, and route risk.
+
+`Python` `FastAPI` `React`
+
+#### 04 · Face Anti-Spoofing with Swin Transformer
 **Team research project · March 2026**
 
 Contributed to research on distinguishing real faces from photo, video, and mask spoofing attempts. The team worked with **18,827 images**, compared fine-tuning strategies, evaluated FGSM and PGD attacks, and explored adversarial training to improve robustness.
@@ -71,7 +76,6 @@ Contributed to research on distinguishing real faces from photo, video, and mask
 
 - **Groupe OCP · Data Science Intern · July–August 2025:** developed an NLP email-classification pipeline for seven categories, integrated Gmail API/OAuth 2.0, and compared models with cross-validation and GridSearchCV.
 - **1337 Coding School · Full-Stack Intern · April–June 2024:** developed a student booking platform with Next.js, Prisma, Google Maps, and OAuth 2.0/JWT authentication.
-- **[NutriTrack](https://github.com/mohamedamineagrar/Linka) · Hackathon, team of three:** cold-chain monitoring with FastAPI, a React dashboard, and agent-based shipment analysis.
 
 </details>
 
